@@ -1,12 +1,9 @@
+import { LinkTo } from '@ember/routing';
 import { pageTitle } from 'ember-page-title';
-import { WelcomePage } from 'ember-welcome-page';
 
 <template>
-  {{pageTitle "ViteRouteSplitting"}}
+  {{pageTitle "MyFancyApp65-novite"}}
 
+  <LinkTo @route="slow-model">slow-model</LinkTo>
   {{outlet}}
-
-  {{! The following component displays Ember's default welcome message. }}
-  <WelcomePage />
-  {{! Feel free to remove this! }}
 </template>

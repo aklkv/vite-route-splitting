@@ -9,5 +9,8 @@ module.exports = async function (defaults) {
     // Add options here
   });
 
-  return compatBuild(app, buildOnce);
+  return compatBuild(app, buildOnce, {
+    // splitAtRoutes: [/^(?!.*(?:\.(?:loading|error))$)[^.]+$/],
+    splitAtRoutes: [/^[^.]+$/],
+  });
 };
